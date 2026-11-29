@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShortSpark</title>
+  <meta name="description" content="ShortSpark is a desktop app that creates short vertical videos and sends them to the creator's own TikTok and YouTube accounts.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><a href="./">ShortSpark</a></header>
+  <h1>Short videos, made on your own computer</h1>
+  <p>ShortSpark is a desktop application that runs locally on the creator's Windows PC. It turns a script into a
+    finished vertical video (voice-over, animation, captions, music) and helps the creator publish it on a regular
+    schedule.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">How publishing works</h2>
+    <ol>
+      <li>The creator connects their own TikTok and/or YouTube account with the official login (OAuth). The app never
+        sees the account password.</li>
+      <li>The creator picks finished videos and a schedule (for example every 4 hours between 08:00 and 24:00).</li>
+      <li><strong>TikTok:</strong> at each scheduled time the app uploads the video to the creator's TikTok inbox as a
+        draft using the Content Posting API (<code>video.upload</code>). The creator receives a TikTok notification,
+        adds the caption, chooses who can see it and posts it from the TikTok app.</li>
+      <li><strong>YouTube:</strong> the video is uploaded with the YouTube Data API and scheduled to go public at the
+        chosen time.</li>
+    </ol>
+  </div>
+
+  <h2>Who it is for</h2>
+  <p>ShortSpark is a personal tool. Each installation is used by its owner to publish their own original
+    videos to their own accounts. It is not a service for third parties and does not post on anyone else's behalf.</p>
+
+  <h2>Data</h2>
+  <p>Everything is stored locally on the creator's computer. There is no ShortSpark server. See the
+    <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  <p class="muted">© 2026 ShortSpark</p>
+</main>
+</body>
+</html>

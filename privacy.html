@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · ShortSpark</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><a href="./">ShortSpark</a></header>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Last updated: 29 November 2026</p>
+
+  <p>ShortSpark ("the app") is a desktop application that runs entirely on the user's own computer. This policy
+    explains what data the app handles when the user connects a TikTok or YouTube account.</p>
+
+  <h2>1. No server, no data collection</h2>
+  <p>The app has no backend server operated by us. We do not collect, receive, sell or share any personal data. All
+    data stays on the user's computer.</p>
+
+  <h2>2. Data stored locally</h2>
+  <ul>
+    <li><strong>Account tokens.</strong> When the user connects TikTok (Login Kit, scopes <code>user.info.basic</code>
+      and <code>video.upload</code>) or YouTube (scopes <code>youtube.upload</code> and <code>youtube.readonly</code>),
+      the access and refresh tokens returned by the platform are stored in a local database on the user's computer.
+      They are used only to upload the user's videos to the user's own account and to read the upload status.</li>
+    <li><strong>Basic profile info.</strong> The TikTok display name / YouTube channel name is stored locally so the
+      app can show which account is connected.</li>
+    <li><strong>Videos and scripts</strong> created in the app are stored locally.</li>
+  </ul>
+
+  <h2>3. Data sent to platforms</h2>
+  <p>When a scheduled upload runs, the app sends the selected video file (and for YouTube its title, description and
+    tags) directly from the user's computer to TikTok or YouTube through their official APIs. This happens only for
+    videos the user has scheduled. The handling of that content by TikTok and Google is governed by their own privacy
+    policies:
+    <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>,
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The app's use of YouTube API Services is
+    subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+  <h2>4. Revoking access and deleting data</h2>
+  <p>The user can disconnect an account at any time on the app's Planner page, which deletes the stored tokens.
+    Access can also be revoked in the TikTok app (Settings → Security → Apps and services) or in the Google account
+    (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>). Uninstalling the app and
+    deleting its folder removes all locally stored data.</p>
+
+  <h2>5. Children</h2>
+  <p>The app is not directed at children under 13 and does not knowingly process their data.</p>
+
+  <h2>6. Changes</h2>
+  <p>Changes to this policy are published on this page with a new date.</p>
+
+  <h2>7. Contact</h2>
+  <p>Questions about this policy can be opened as an issue at
+    <a href="https://github.com/TwoStackcz/shortspark/issues">github.com/TwoStackcz/shortspark/issues</a>.</p>
+
+  <nav><a href="./">Home</a><a href="terms.html">Terms of Service</a></nav>
+</main>
+</body>
+</html>
